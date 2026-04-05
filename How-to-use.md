@@ -35,13 +35,13 @@ First, the loop keeps looping as we want it to (remember, it's ***BYOL***)
 <br>
 It also then sets ```result``` to the ```ffor``` function we want (in this case, ```ffor8```), with the parameters we want (loops 10 times, and the current number is i, which is set to 0 at the start)
 <br>
-Then it checks if ```result``` is **larger** than -1 (the exit value), if that is true, it changes i to result, prints the number and keeps going.
+Then it checks if ```result``` is **larger** than -1 (the exit value), if that is true, it changes ```i``` to result, prints the number and keeps going.
 <br>
 <br>
 The next thing it does, is check if the result is equal to the exit value, if this is true, it exits the loop via break
 <br>
 <br>
-then the ```else``` statement is just for demonstrational purposes you can really just increment ```i``` manually, or set it to ```result```
+then the ```else``` statement is just for demonstrational purposes, you can really just increment ```i``` manually, or set it to ```result```
 <br>
 <br>
 this should now output:
